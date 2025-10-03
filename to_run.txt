@@ -1,0 +1,11 @@
+python verify.py --backbone ../models/backbone_embedding.keras \
+  --genuine ../test_data/U017/genuine/g1.png ../test_data/U017/genuine/g2.png \
+  --test ../test_data/U017/test005f.png --scale 0.88 --global-threshold 0.72
+
+
+test_data\nanu1\genuine
+
+python verify.py \ --backbone ../models/backbone_embedding.keras \ --genuine ../test_data/U017/genuine/g1.png ../test_data/U017/genuine/g2.png \ --test ../test_data/U017/test001g.png
+
+
+python verify.py \ --backbone ../models/backbone_embedding.keras \ --genuine ../test_data/U017/genuine/g1.png ../test_data/U017/genuine/g2.png \ --test ../test_data/U017/test001g.png \ --global-threshold 0.6859
